@@ -231,6 +231,10 @@ test/MuscleAnalyzerTest.java
 - [ ] Graphical dashboard
 - [ ] Customizable training targets
 
+## Demo
+
+[Watch the Workout Analyzer Video Walkthrough on YouTube](https://youtu.be/gKK2TQN0lEU)
+
 
 ## API Acknowledgment
 
