@@ -77,7 +77,7 @@ public class Main {
 
                         }
 
-                        IO.println("\nShowing %d English-language exercises.".formatted(exercises.size()));
+                        IO.println("\nShowing %d exercises.".formatted(exercises.size()));
 
                     } catch (IOException e) {
                         IO.println("API error: " + e.getMessage());
